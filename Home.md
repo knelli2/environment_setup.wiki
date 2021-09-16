@@ -2,14 +2,14 @@
 Here I'll detail how I setup my environment because I often forget how I do it and it's a pain in the ass to figure it out every time. The repo contains all the files I use that are related to my setup. Some depend on installed packages so make sure you install things first, then copy the files.
 
 ## Things to install
-Here is a list of packages that are good to have. I like to use Ubuntu 18, so this command works there. Note: this will install the default versions of everything. If you want a specific version (say like clang-10) just replace the package.
+Here is a list of packages that are good to have. I like to use Ubuntu 18, so this command works there. Note: this will install the default versions of everything. If you want a specific version just replace the package.
 ```
 sudo apt install gcc g++ gfortran \
                  gdb git autoconf \
                  libopenblas-dev liblapack-dev \
                  libhdf5-dev hdf5-tools \
                  libgsl0-dev \
-                 clang clangd clang-format clang-tidy \
+                 clang-10 clang-format clang-tidy \
                  libjemalloc1 libjemalloc-dev \
                  wget \
                  libboost-dev libboost-program-options-dev \
