@@ -79,33 +79,33 @@ If you're going to be developing [SpECTRE](https://github.com/sxs-collaboration/
 
 - [LIBXSMM](https://github.com/hfp/libxsmm/)
 ```
-git clone https://github.com/hfp/libxsmm/
-cd libxsmm
-git checkout 1.16.2
+git clone https://github.com/hfp/libxsmm/ \
+cd libxsmm \
+git checkout 1.16.2 \
 sudo make install PREFIX=/usr/local -j4
 ```
 - [Catch](https://github.com/catchorg/Catch2) (Header only libraries are nice :) )
 ```
-git clone https://github.com/catchorg/Catch2
-cd Catch2
-git checkout v2.13.7
+git clone https://github.com/catchorg/Catch2 \
+cd Catch2 \
+git checkout v2.13.7 \
 sudo mv catch.hpp /usr/local/include
 ```
 
 - [Blaze](https://bitbucket.org/blaze-lib/blaze/) (Header only libraries are nice :) )
 ```
-wget https://bitbucket.org/blaze-lib/blaze/downloads/blaze-3.8.tar.gz
-tar -xf blaze-3.8.tar.gz
-cd blaze-3.8
-cmake -DCMAKE_INSTALL_PREFIX=/usr/local/
-sudo make install
+wget https://bitbucket.org/blaze-lib/blaze/downloads/blaze-3.8.tar.gz \
+tar -xf blaze-3.8.tar.gz \
+cd blaze-3.8 \
+cmake -DCMAKE_INSTALL_PREFIX=/usr/local/ \
+sudo make install \
 sudo mv blaze /usr/local/include
 ```
 
 - [libsharp](https://github.com/Libsharp/libsharp)
 ```
-git clone https://github.com/Libsharp/libsharp
-cd libsharp
+git clone https://github.com/Libsharp/libsharp \
+cd libsharp \
 autoconf && \
 ./configure --enable-pic --disable-openmp && \
 make -j4 && \
@@ -115,9 +115,9 @@ sudo mv ./auto/include/* /usr/local/include
 
 - [brigand](https://github.com/edouarda/brigand) (Header only libraries are nice :) )
 ```
-git clone https://github.com/edouarda/brigand
-cd brigand
-sudo mv brigand /usr/include
+git clone https://github.com/edouarda/brigand \
+cd brigand \
+sudo mv brigand /usr/local/include
 ```
 
 - [yamlcpp](https://github.com/jbeder/yaml-cpp) (install 0.6.3 since the latest develop causes a test to fail in SpECTRE)
