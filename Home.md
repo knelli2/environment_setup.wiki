@@ -8,7 +8,7 @@ sudo apt install gcc g++ gfortran \
                  gdb git autoconf \
                  libopenblas-dev liblapack-dev \
                  libhdf5-dev hdf5-tools \
-                 libgsl0-dev \
+                 libgsl-dev \
                  clang-10 clang-format clang-tidy \
                  libjemalloc1 libjemalloc-dev \
                  wget lcov \
