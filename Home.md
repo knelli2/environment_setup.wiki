@@ -135,10 +135,10 @@ sudo make install
 - [charm++](https://github.com/UIUC-PPL/charm)
 I prefer clang so I use that in the build commands
 ```
-git clone https://github.com/UIUC-PPL/charm \
-cd charm \
-git checkout v6.10.2 \
-./build charm++ multicore-linux-x86_64 clang --with-production \
+git clone https://github.com/UIUC-PPL/charm && \
+cd charm && \
+git checkout v6.10.2 && \
+./build charm++ multicore-linux-x86_64 clang --with-production && \
 ./build everylb multicore-linux-x86_64 clang --with-production 
 ```
 
