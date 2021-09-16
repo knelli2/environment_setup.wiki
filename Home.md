@@ -10,7 +10,7 @@ sudo apt install gcc g++ gfortran \
                  libhdf5-dev hdf5-tools \
                  libgsl0-dev \
                  clang clangd clang-format clang-tidy \
-                 libjemalloc2 libjemalloc-dev \
+                 libjemalloc1 libjemalloc-dev \
                  wget \
                  libboost-dev libboost-program-options-dev \
                  libboost-thread-dev libboost-tools-dev libssl-dev \
