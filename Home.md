@@ -11,7 +11,7 @@ sudo apt install gcc g++ gfortran \
                  libgsl0-dev \
                  clang-10 clang-format clang-tidy \
                  libjemalloc1 libjemalloc-dev \
-                 wget \
+                 wget lcov \
                  libboost-dev libboost-program-options-dev \
                  libboost-thread-dev libboost-tools-dev libssl-dev \
                  python3-pip python3-numpy \
@@ -90,7 +90,7 @@ sudo make install PREFIX=/usr/local -j4
 git clone https://github.com/catchorg/Catch2 && \
 cd Catch2 && \
 git checkout v2.13.7 && \
-sudo mv catch.hpp /usr/local/include
+sudo mv single_include/catch2/catch.hpp /usr/local/include
 ```
 
 - [Blaze](https://bitbucket.org/blaze-lib/blaze/) (Header only libraries are nice :) )
@@ -145,5 +145,5 @@ git checkout v6.10.2 && \
 
 - Python stuff
 ```
-pip3 install beautifulsoup4 pybtex
+pip3 install beautifulsoup4 pybtex coverxygen yapf
 ```
