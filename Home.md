@@ -22,11 +22,11 @@ sudo apt install gcc g++ gfortran \
 #### CMake
 You can include `cmake` in the above command, but sometimes that version is too old. Here is how to install a newer version from source:
 ```
-wget https://github.com/Kitware/CMake/archive/v3.18.2.tar.gz \
-tar -xf  v3.18.2.tar.gz \
-cd cmake \
-./bootstrap \
-make -j4 \
+wget https://cmake.org/files/v3.18/cmake-3.18.2.tar.gz && \
+tar -xf  cmake-3.18.2.tar.gz && \
+cd cmake-3.18.2 && \
+./bootstrap && \
+make -j4 # change the number of threads to whatever you want here to make it go quicker
 sudo make install
 ```
 
@@ -79,33 +79,33 @@ If you're going to be developing [SpECTRE](https://github.com/sxs-collaboration/
 
 - [LIBXSMM](https://github.com/hfp/libxsmm/)
 ```
-git clone https://github.com/hfp/libxsmm/ \
-cd libxsmm \
-git checkout 1.16.2 \
+git clone https://github.com/hfp/libxsmm/ && \
+cd libxsmm && \
+git checkout 1.16.2 && \
 sudo make install PREFIX=/usr/local -j4
 ```
 - [Catch](https://github.com/catchorg/Catch2) (Header only libraries are nice :) )
 ```
-git clone https://github.com/catchorg/Catch2 \
-cd Catch2 \
-git checkout v2.13.7 \
+git clone https://github.com/catchorg/Catch2 && \
+cd Catch2 && \
+git checkout v2.13.7 && \
 sudo mv catch.hpp /usr/local/include
 ```
 
 - [Blaze](https://bitbucket.org/blaze-lib/blaze/) (Header only libraries are nice :) )
 ```
-wget https://bitbucket.org/blaze-lib/blaze/downloads/blaze-3.8.tar.gz \
-tar -xf blaze-3.8.tar.gz \
-cd blaze-3.8 \
-cmake -DCMAKE_INSTALL_PREFIX=/usr/local/ \
-sudo make install \
+wget https://bitbucket.org/blaze-lib/blaze/downloads/blaze-3.8.tar.gz && \
+tar -xf blaze-3.8.tar.gz && \
+cd blaze-3.8 && \
+cmake -DCMAKE_INSTALL_PREFIX=/usr/local/ && \
+sudo make install && \
 sudo mv blaze /usr/local/include
 ```
 
 - [libsharp](https://github.com/Libsharp/libsharp)
 ```
-git clone https://github.com/Libsharp/libsharp \
-cd libsharp \
+git clone https://github.com/Libsharp/libsharp && \
+cd libsharp && \
 autoconf && \
 ./configure --enable-pic --disable-openmp && \
 make -j4 && \
@@ -115,8 +115,8 @@ sudo mv ./auto/include/* /usr/local/include
 
 - [brigand](https://github.com/edouarda/brigand) (Header only libraries are nice :) )
 ```
-git clone https://github.com/edouarda/brigand \
-cd brigand \
+git clone https://github.com/edouarda/brigand && \
+cd brigand && \
 sudo mv brigand /usr/local/include
 ```
 
