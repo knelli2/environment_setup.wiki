@@ -77,6 +77,9 @@ If you need to do visualization
 
 ### SpECTRE
 If you're going to be developing [SpECTRE](https://github.com/sxs-collaboration/spectre), you'll need some additional packages that need to be installed from source and included in your native environment. (Unless you want to use a container, then just use one of those). Sending everything to `/usr/local` makes it so everything is included in your path automatically.
+- clang: If you choose to use clang as your compiler, the version that is downloaded using `sudo apt install` isn't sufficient for SpECTRE. I like to use clang-10 which is downloaded simply by `sudo apt install clang-10`
+
+- cmake: I explicitly don't have cmake in that first long list of packages to install because again the version from `sudo apt install` isn't sufficient for SpECTRE. Follow the instructions in the cmake section above.
 
 - [LIBXSMM](https://github.com/hfp/libxsmm/)
 ```
@@ -85,7 +88,7 @@ cd libxsmm && \
 git checkout 1.16.2 && \
 sudo make install PREFIX=/usr/local -j4
 ```
-- [Catch](https://github.com/catchorg/Catch2) (Header only libraries are nice :) )
+- [Catch](https://github.com/catchorg/Catch2) (Header only libraries are nice :) but make sure you use `single_include/catch2/catch.hpp` here otherwise you'll get errors that it can't find other files.)
 ```
 git clone https://github.com/catchorg/Catch2 && \
 cd Catch2 && \
