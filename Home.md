@@ -22,11 +22,11 @@ sudo apt install gcc g++ gfortran \
 #### CMake
 You can include `cmake` in the above command, but sometimes that version is too old. Here is how to install a newer version from source:
 ```
-wget https://github.com/Kitware/CMake/archive/v3.18.2.tar.gz
-tar xf  v3.18.2.tar.gz
-cd cmake
-./bootstrap
-make -j4
+wget https://github.com/Kitware/CMake/archive/v3.18.2.tar.gz \
+tar xf  v3.18.2.tar.gz \
+cd cmake \
+./bootstrap \
+make -j4 \
 sudo make install
 ```
 
