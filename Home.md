@@ -96,7 +96,7 @@ git checkout v2.13.7 && \
 sudo mv single_include/catch2/catch.hpp /usr/local/include
 ```
 
-- [Blaze](https://bitbucket.org/blaze-lib/blaze/) (Header only libraries are nice :) )
+- [Blaze](https://bitbucket.org/blaze-lib/blaze/) (Header only libraries are nice :). Note that the docs currently say that SpECTRE needs v3.7, but that's wrong. It needs v3.8 )
 ```
 wget https://bitbucket.org/blaze-lib/blaze/downloads/blaze-3.8.tar.gz && \
 tar -xf blaze-3.8.tar.gz && \
