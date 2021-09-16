@@ -150,3 +150,6 @@ git checkout v6.10.2 && \
 ```
 pip3 install beautifulsoup4 pybtex coverxygen yapf
 ```
+
+
+(This page is modeled after https://github.com/nilsdeppe/MyEnvironment/wiki. Thanks nils :) )
