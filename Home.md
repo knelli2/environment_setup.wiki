@@ -121,7 +121,7 @@ sudo mv ./auto/include/* /usr/local/include
 ```
 git clone https://github.com/edouarda/brigand && \
 cd brigand && \
-sudo mv brigand /usr/local/include
+sudo mv include/brigand /usr/local/include
 ```
 
 - [yamlcpp](https://github.com/jbeder/yaml-cpp) (install 0.6.3 since the latest develop causes a test to fail in SpECTRE)
