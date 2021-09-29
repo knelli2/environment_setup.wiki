@@ -19,6 +19,7 @@ sudo apt install gcc g++ gfortran \
                  python3-matplotlib python3-pandas \
                  ccache doxygen gnome-tweaks \
 ```
+Note: `libjemalloc1` is on Ubuntu 18, but `libjemalloc2` is on Ubuntu 20.
 
 #### CMake
 You can include `cmake` in the above command, but sometimes that version is too old. Here is how to install a newer version from source:
