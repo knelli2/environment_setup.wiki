@@ -11,7 +11,7 @@ sudo apt install gcc g++ gfortran \
                  libgsl-dev \
                  clang-10 clang-format clang-tidy \
                  libjemalloc1 libjemalloc-dev \
-                 wget lcov vim figlet \
+                 wget lcov vim figlet ffmpeg \
                  libboost-dev libboost-program-options-dev \
                  libboost-thread-dev libboost-tools-dev libssl-dev \
                  python3-pip python3-numpy \
