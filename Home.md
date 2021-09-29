@@ -19,7 +19,9 @@ sudo apt install gcc g++ gfortran \
                  python3-matplotlib python3-pandas \
                  ccache doxygen gnome-tweaks \
 ```
-Note: `libjemalloc1` is on Ubuntu 18, but `libjemalloc2` is on Ubuntu 20.
+Notes:
+- `libjemalloc1` is on Ubuntu 18, but `libjemalloc2` is on Ubuntu 20.
+- When installing `clang-10` it probably won't make a link to just `clang` so trying the command `clang --version` will fail even if you have `clang-10` installed. Fix this by going into `/usr/bin`, doing `ls -l clang-10` and `ls -l clang-10++` to see where `clang-10` and `clang-10++` point to, then making new links with `ln -s link/from/previous/clang-10 clang-10` and `ln -s link/from/previous/clang-10++ clang-10++`.
 
 #### CMake
 You can include `cmake` in the above command, but sometimes that version is too old. Here is how to install a newer version from source:
