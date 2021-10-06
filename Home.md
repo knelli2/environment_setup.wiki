@@ -22,6 +22,8 @@ sudo apt install gcc g++ gfortran \
 Notes:
 - `libjemalloc1` is on Ubuntu 18, but `libjemalloc2` is on Ubuntu 20.
 - When installing `clang-10` it probably won't make a link to just `clang` so trying the command `clang --version` will fail even if you have `clang-10` installed. Fix this by going into `/usr/bin`, doing `ls -l clang-10` and `ls -l clang-10++` to see where `clang-10` and `clang-10++` point to, then making new links with `ln -s link/from/previous/clang-10 clang-10` and `ln -s link/from/previous/clang-10++ clang-10++`.
+- If you want to `ssh` into your machine, you'll need to `sudo apt install openssh-server`. I don't have this in the long list just for security reasons.
+- Want a fun command? `sudo apt install sl`
 
 #### CMake
 You can include `cmake` in the above command, but sometimes that version is too old. Here is how to install a newer version from source:
