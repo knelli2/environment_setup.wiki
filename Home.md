@@ -36,6 +36,9 @@ make -j4 # change the number of threads to whatever you want here to make it go 
 sudo make install
 ```
 
+### SSH Keys
+To generate a new ssh key, follow the simple instructions [here](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent).
+
 ## Personalized settings
 ### GNOME tweaks extension: Workspace Matrix.
 This makes my virtual desktops into a nice grid that you can switch between using  `Ctl+Alt+` arrow keys.
