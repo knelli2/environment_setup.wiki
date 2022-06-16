@@ -149,9 +149,8 @@ Since we use charm v7 now, check if we need to use the patch from Nils.
 ```
 git clone https://github.com/UIUC-PPL/charm && \
 cd charm && \
-git checkout v7.0.2 && \
-./build LIBS multicore-linux-x86_64 --with-production --with-shared -j4 && \
-./build everylb multicore-linux-x86_64 --with-production --with-shared -j4
+git checkout v7.0.0 && \
+./build LIBS multicore-linux-x86_64 --with-production --build-shared -j4
 ```
 
 - Python stuff
