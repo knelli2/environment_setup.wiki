@@ -145,13 +145,13 @@ sudo make install
 ```
 
 - [charm++](https://github.com/UIUC-PPL/charm)
-I prefer clang so I use that in the build commands
+Since we use charm v7 now, check if we need to use the patch from Nils.
 ```
 git clone https://github.com/UIUC-PPL/charm && \
 cd charm && \
-git checkout v6.10.2 && \
-./build charm++ multicore-linux-x86_64 clang --with-production && \
-./build everylb multicore-linux-x86_64 clang --with-production 
+git checkout v7.0.2 && \
+./build LIBS multicore-linux-x86_64 --with-production --with-shared -j4 && \
+./build everylb multicore-linux-x86_64 --with-production --with-shared -j4
 ```
 
 - Python stuff
