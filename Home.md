@@ -145,7 +145,7 @@ sudo make install
 ```
 
 - [charm++](https://github.com/UIUC-PPL/charm)
-Since we use charm v7 now, check if we need to use the patch from Nils.
+Since we use charm v7 now, you will need to apply the patch in the `spectre/support/Charm` directory.
 ```
 git clone https://github.com/UIUC-PPL/charm && \
 cd charm && \
