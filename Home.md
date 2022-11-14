@@ -36,6 +36,14 @@ make -j4 # change the number of threads to whatever you want here to make it go 
 sudo make install
 ```
 
+#### $\LaTeX$
+
+For some reason this took me a while to figure out. You need both of these packages otherwise bad things will happen.
+```
+sudo apt install texlive-latex-base
+sudo apt install texlive-latex-extra
+```
+
 ### SSH Keys
 To generate a new ssh key, follow the simple instructions [here](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent).
 
