@@ -154,12 +154,24 @@ sudo make install
 
 - [charm++](https://github.com/UIUC-PPL/charm)
 Since we use charm v7 now, you will need to apply the patch in the `spectre/support/Charm` directory.
+This is for a multicore build of charm on Ubuntu 20.04 LTS
 ```
 git clone https://github.com/UIUC-PPL/charm && \
 cd charm && \
 git checkout v7.0.0 && \
 ./build LIBS multicore-linux-x86_64 --with-production --build-shared -j4
 ```
+
+However, if you want an mpi-smp build of charm on Ubuntu 20.04 LTS, you'll need to do
+```
+export LDFLAGS="-lopen-pal"
+git clone https://github.com/UIUC-PPL/charm && \
+cd charm && \
+git checkout v7.0.0 && \
+./build LIBS mpi-linux-x86_64-smp --with-production --build-shared -j4
+```
+
+The `export LDFLAGS="-lopen-pal"` is related to [this](https://bugs.launchpad.net/ubuntu/+source/openmpi/+bug/1941786) issue
 
 - Python stuff
 ```
